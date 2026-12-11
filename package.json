@@ -1,0 +1,22 @@
+{
+  "name": "crm-leads",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mini-CRM pessoal para controle de leads de venda de sites",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "better-sqlite3": "^13.2.0",
+    "chart.js": "^4.6.2",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  }
+}
